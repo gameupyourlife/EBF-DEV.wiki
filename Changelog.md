@@ -1,5 +1,6 @@
 Field Hospital:
-	Org: 20 -> 50
+	
+        Org: 20 -> 50
 	Recovery Rate: 0.3 -> 0.7
 
 Air:
